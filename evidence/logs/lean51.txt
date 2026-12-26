@@ -1,0 +1,11 @@
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+prerequisite_modules=1035 LEAN_NUM_THREADS=1
+allowlist=Classical.choice, Quot.sound, propext
+sha256 IsingStability_B50.zip bf158964cfbd08ce8dc0310a96f73e449a201a9d3b1b1872bb3e9ca1760b23f7
+$ lean -DwarningAsError=true -o Dephasing51.olean Dephasing51.lean
+$ leanchecker --verbose Dephasing51
+replaying Dephasing51
+sha256 Dephasing51.lean 7390fb08cee93c0b893cc7aa0b8c633536ee1c11cefd6aea3cf7c2692233a54f
+$ lean -DwarningAsError=true Audit51.lean
+Dephasing51 declarations=43 generated=21 source_theorems=16 all_theorems=32
+PASS modules=1 declarations=43 source=22 generated=21 source_theorems=16 printed_theorems=32 private_source_theorems=0

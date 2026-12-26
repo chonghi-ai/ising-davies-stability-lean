@@ -1,0 +1,11 @@
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+prerequisite_modules=913 LEAN_NUM_THREADS=1
+allowlist=Classical.choice, Quot.sound, propext
+sha256 IsingStability_B46.zip e806cd62a48114b36083feb906c48de73d75e72d44c734e8841ff978ddbac80e
+$ lean -DwarningAsError=true -o Uniform48.olean Uniform48.lean
+$ leanchecker --verbose Uniform48
+replaying Uniform48
+sha256 Uniform48.lean a55a9a188ec626081ff909a236e7d5519e5dc8a09c8b5aeb75839d82dc7c9faa
+$ lean -DwarningAsError=true Audit48.lean
+Uniform48 declarations=94 generated=29 source_theorems=44 all_theorems=59
+PASS modules=1 declarations=94 source=65 generated=29 source_theorems=44 printed_theorems=59 private_source_theorems=0

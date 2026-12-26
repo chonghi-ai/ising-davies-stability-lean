@@ -1,0 +1,6 @@
+'IsingStability.Stopped.Family48.allFamilies55' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingStability.Stopped.Family48.characterization55' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingStability.Stopped.Family48.line_iff55' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingStability.Stopped.Family48.line_interval55' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingStability.Stopped.Family48.ray_iff55' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingStability.Stopped.Family48.weak_ray55' depends on axioms: [propext, Classical.choice, Quot.sound]

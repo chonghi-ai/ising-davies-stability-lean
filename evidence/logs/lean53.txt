@@ -1,0 +1,11 @@
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+prerequisite_modules=1253 LEAN_NUM_THREADS=1
+allowlist=Classical.choice, Quot.sound, propext
+sha256 IsingStability_B52.zip 7e509ac527a60252f991b413fcbde2867c79b9b106f3f25e3219cb6c91fd69f8
+$ lean -DwarningAsError=true -o Finite53.olean Finite53.lean
+$ leanchecker --verbose Finite53
+replaying Finite53
+sha256 Finite53.lean 70daaa1b6c347285e9eae76ae7873945384ec10eb16e2ed37434d60a6ef081af
+$ lean -DwarningAsError=true Audit53.lean
+Finite53 declarations=45 generated=11 source_theorems=26 all_theorems=37
+PASS modules=1 declarations=45 source=34 generated=11 source_theorems=26 printed_theorems=37 private_source_theorems=0

@@ -1,0 +1,261 @@
+row	paper_reference	passage	v7_TeX_lines	locator_role	lean_declaration	source	line
+001	1.1	statement	189-206	statement entry	IsingStability.Stopped.Paper.main	lean/Bridge33.lean	26
+002	1.1	proof	1753-1790	associated result	IsingStability.Stopped.Paper.main	lean/Bridge33.lean	26
+003	2.1	statement	471-486	statement entry	IsingStability.Stopped.local_identities	lean/Lemma21.lean	30
+004	2.1	proof	488-518	associated result	IsingStability.Stopped.local_identities	lean/Lemma21.lean	30
+005	2.2	statement	546-552	statement entry	IsingStability.Stopped.mixing_at_successive_times	lean/Lemma22.lean	57
+006	2.2	proof	553-559	associated result	IsingStability.Stopped.mixing_at_successive_times	lean/Lemma22.lean	57
+007	3.1	statement	582-589	statement entry	IsingStability.Stopped.pauli_averaging	lean/Lemma31.lean	73
+008	3.1	proof	591-601	associated result	IsingStability.Stopped.pauli_averaging	lean/Lemma31.lean	73
+009	3.2	statement	603-608	statement entry	IsingStability.Stopped.local_map_bound	lean/Lemma32.lean	32
+010	3.2	proof	610-613	associated result	IsingStability.Stopped.local_map_bound	lean/Lemma32.lean	32
+011	3.3	statement	625-633	statement entry	IsingStability.Stopped.common_propagation_bound	lean/Lemma33.lean	75
+012	3.3	proof	635-660	associated result	IsingStability.Stopped.common_propagation_bound	lean/Lemma33.lean	75
+013	3.4	statement	668-675	statement entry	IsingStability.Stopped.dephasing_bounds	lean/Lemma34.lean	58
+014	3.4	proof	677-746	associated result	IsingStability.Stopped.dephasing_bounds	lean/Lemma34.lean	58
+015	3.5	statement	762-768	statement entry	IsingStability.Stopped.switch_off_near_site	lean/Proposition35.lean	57
+016	3.5	proof	770-790	associated result	IsingStability.Stopped.switch_off_near_site	lean/Proposition35.lean	57
+017	3.6	statement	792-799	statement entry	IsingStability.Stopped.discard_ball_coherences	lean/Lemma36.lean	31
+018	3.6	proof	801-814	associated result	IsingStability.Stopped.discard_ball_coherences	lean/Lemma36.lean	31
+019	3.7	statement	818-825	statement entry	IsingStability.Stopped.fixed_volume_stability	lean/Proposition37.lean	79
+020	3.7	proof	827-867	associated result	IsingStability.Stopped.fixed_volume_stability	lean/Proposition37.lean	79
+021	4.1	statement	877-889	statement entry	IsingStability.Stopped.stopped_comparison	lean/StoppedComparison.lean	44
+022	4.1	proof	1325-1414	associated result	IsingStability.Stopped.stopped_comparison	lean/StoppedComparison.lean	44
+023	4.2	statement	979-988	statement entry	IsingStability.Stopped.reduce_to_common_exterior	lean/Lemma42.lean	37
+024	4.2	proof	990-1008	associated result	IsingStability.Stopped.reduce_to_common_exterior	lean/Lemma42.lean	37
+025	4.3	statement	1022-1035	statement entry	IsingStability.Stopped.interior_updates_and_common_evolution	lean/Lemma43.lean	99
+026	4.3	proof	1037-1050	associated result	IsingStability.Stopped.interior_updates_and_common_evolution	lean/Lemma43.lean	99
+027	4.4	statement	1093-1100	statement entry	IsingStability.Stopped.coupled_marginal_identities	lean/Lemma44.lean	120
+028	4.4	proof	1102-1125	associated result	IsingStability.Stopped.coupled_marginal_identities	lean/Lemma44.lean	120
+029	4.5	statement	1127-1133	statement entry	IsingStability.Stopped.stopped_decomposition	lean/Lemma45.lean	97
+030	4.5	proof	1135-1141	associated result	IsingStability.Stopped.stopped_decomposition	lean/Lemma45.lean	97
+031	4.6	statement	1189-1202	statement entry	IsingStability.Stopped.finite_approximation_and_mass_balance	lean/Lemma46.lean	51
+032	4.6	proof	1204-1226	associated result	IsingStability.Stopped.finite_approximation_and_mass_balance	lean/Lemma46.lean	51
+033	4.7	statement	1249-1258	statement entry	IsingStability.Stopped.pathwise_comparison	lean/Lemma47.lean	40
+034	4.7	proof	1260-1296	associated result	IsingStability.Stopped.pathwise_comparison	lean/Lemma47.lean	40
+035	4.8	statement	1298-1304	statement entry	IsingStability.Stopped.finite_speed_ordered_paths	lean/Lemma48.lean	35
+036	4.8	proof	1305-1321	associated result	IsingStability.Stopped.finite_speed_ordered_paths	lean/Lemma48.lean	35
+037	5.1	statement	1426-1440	statement entry	IsingStability.Stopped.finite_size_criterion	lean/Theorem51.lean	39
+038	5.1	proof	1442-1493	associated result	IsingStability.Stopped.finite_size_criterion	lean/Theorem51.lean	39
+039	5.2	statement	1497-1504	statement entry	IsingStability.Stopped.stability_of_polylog_mixing	lean/Theorem52.lean	53
+040	5.2	proof	1506-1519	associated result	IsingStability.Stopped.stability_of_polylog_mixing	lean/Theorem52.lean	53
+041	5.3	statement	1537-1541	statement entry	IsingStability.Stopped.stability_of_uniform_restrictions	lean/Corollary53.lean	62
+042	5.3	proof	1543-1552	associated result	IsingStability.Stopped.stability_of_uniform_restrictions	lean/Corollary53.lean	62
+043	6.1	statement	1558-1564	statement entry	IsingStability.Stopped.ClockGrid.Schedule.Origin.lemma61	lean/Block32Main.lean	1220
+044	6.1	proof	1566-1585	associated result	IsingStability.Stopped.ClockGrid.Schedule.Origin.lemma61	lean/Block32Main.lean	1220
+045	6.2	statement	1587-1590	statement entry	IsingStability.Stopped.ClockGrid.Schedule.Origin.cor62	lean/Block32Main.lean	1244
+046	6.2	proof	1592-1600	associated result	IsingStability.Stopped.ClockGrid.Schedule.Origin.cor62	lean/Block32Main.lean	1244
+047	6.3	statement	1626-1628	statement entry	IsingStability.Stopped.Paper.classical	lean/Bridge33.lean	32
+048	6.3	proof	1630-1682	associated result	IsingStability.Stopped.Paper.classical	lean/Bridge33.lean	32
+049	6.4	statement	1684-1690	statement entry	IsingStability.Stopped.Susc.Rate.uniform_time	lean/Rate28MSW.lean	51
+050	6.4	proof	1692-1751	associated result	IsingStability.Stopped.Susc.Rate.uniform_time	lean/Rate28MSW.lean	51
+051	6.5	statement	1794-1800	statement entry	IsingStability.Stopped.Paper.weighted	lean/Bridge33.lean	36
+052	6.5	proof	1801-1812	associated result	IsingStability.Stopped.Paper.weighted	lean/Bridge33.lean	36
+053	6.6	statement	1814-1822	statement entry	IsingStability.Stopped.Weighted.endpoint_two_states	lean/PureTransverse.lean	852
+054	6.6	proof	1814-1822	associated result	IsingStability.Stopped.Weighted.endpoint_two_states	lean/PureTransverse.lean	852
+055	7.1	statement	2084-2092	statement entry	IsingStability.Stopped.proposition_71	lean/RegionResults.lean	26
+056	7.1	proof	2093-2107	associated result	IsingStability.Stopped.proposition_71	lean/RegionResults.lean	26
+057	7.2	statement	2133-2150	statement entry	IsingStability.Stopped.proposition_72	lean/RegionResults.lean	41
+058	7.2	proof	2152-2305	associated result	IsingStability.Stopped.proposition_72	lean/RegionResults.lean	41
+059	7.3	statement	2322-2327	statement entry	IsingStability.Stopped.corollary_73	lean/Corollary73.lean	14
+060	7.3	proof	2328-2337	associated result	IsingStability.Stopped.corollary_73	lean/Corollary73.lean	14
+061	8.1	statement	2343-2358	statement entry	IsingStability.Stopped.single_neighbour_influence	lean/Lemma81.lean	47
+062	8.1	proof	2360-2391	associated result	IsingStability.Stopped.single_neighbour_influence	lean/Lemma81.lean	47
+063	8.2	statement	2401-2408	statement entry	IsingStability.Stopped.Wing.corollary82	lean/Wing30Decay.lean	57
+064	8.2	proof	2410-2471	associated result	IsingStability.Stopped.Wing.corollary82	lean/Wing30Decay.lean	57
+065	8.3	statement	2489-2509	statement entry	IsingStability.Stopped.proposition_83	lean/Proposition83.lean	30
+066	8.3	proof	2511-2557	associated result	IsingStability.Stopped.proposition_83	lean/Proposition83.lean	30
+067	Appendix A	statement	2612-2680	statement entry	IsingStability.Stopped.Cover.appendix	lean/Block32Main.lean	1038
+068	Appendix A	proof	2612-2680	associated result	IsingStability.Stopped.Cover.appendix	lean/Block32Main.lean	1038
+069	2.2	clause	546-550	clause support	IsingStability.Stopped.mixing_of_limit	lean/Lemma22.lean	69
+069	2.2	clause	546-550	clause support	IsingStability.Stopped.projection_of_limit	lean/LimitChannel.lean	51
+069	2.2	clause	546-550	clause support	IsingStability.Stopped.mixing_at_successive_times	lean/Lemma22.lean	57
+069	2.2	clause	546-550	clause support	IsingStability.Stopped.mixing_step	lean/Lemma22.lean	29
+070	2.2	clause	550-552	clause support	IsingStability.Stopped.mixing_of_invariant	lean/Lemma22.lean	74
+070	2.2	clause	550-552	clause support	IsingStability.Stopped.projection_of_invariant	lean/LimitChannel.lean	42
+070	2.2	clause	550-552	clause support	IsingStability.Stopped.replacement_apply	lean/LimitChannel.lean	36
+070	2.2	clause	550-552	clause support	IsingStability.Stopped.mixing_stationary	lean/Lemma22.lean	78
+071	2.2	clause	553-559	clause support	IsingStability.Stopped.traceNorm_spectral	lean/TraceNormJordan.lean	109
+071	2.2	clause	553-559	clause support	IsingStability.Stopped.traceNorm_contract	lean/TraceContract.lean	55
+071	2.2	clause	553-559	clause support	IsingStability.Stopped.jordan_decomposition	lean/TraceContract.lean	32
+071	2.2	clause	553-559	clause support	IsingStability.Stopped.psd_as_state	lean/TraceContract.lean	18
+071	2.2	clause	553-559	clause support	IsingStability.Stopped.traceless_pair_bound	lean/TraceContract.lean	61
+071	2.2	clause	553-559	clause support	IsingStability.Stopped.mixing_error_bound	lean/Lemma22.lean	21
+071	2.2	clause	553-559	clause support	IsingStability.Stopped.mixing_bounds	lean/MixingDistance.lean	49
+072	4.4	clause	1093-1095	clause support	IsingStability.Stopped.coupled_marginal_identities	lean/Lemma44.lean	120
+072	4.4	clause	1093-1095	clause support	IsingStability.Stopped.torus_marginals	lean/TorusInstance.lean	77
+072	4.4	clause	1093-1095	clause support	IsingStability.Stopped.physical_marginals	lean/PhysicalSplit.lean	115
+072	4.4	clause	1093-1095	clause support	IsingStability.Stopped.physical_split	lean/PhysicalSplit.lean	99
+072	4.4	clause	1093-1095	clause support	IsingStability.Stopped.common_trace	lean/PhysicalSplit.lean	79
+072	4.4	clause	1093-1095	clause support	IsingStability.Stopped.survives_iff	lean/TorusInstance.lean	22
+072	4.4	clause	1093-1095	clause support	IsingStability.Stopped.cutPerturbation_gkls	lean/TorusInstance.lean	48
+072	4.4	clause	1093-1095	clause support	IsingStability.Stopped.cut_invariant	lean/PhysicalSplit.lean	105
+072	4.4	clause	1093-1095	clause support	IsingStability.Stopped.torus_cut_generator	lean/CutPropagation.lean	28
+073	4.4	clause	1097	clause support	IsingStability.Stopped.joint_total	lean/JointGenerator.lean	145
+073	4.4	clause	1097	clause support	IsingStability.Stopped.trace_balance	lean/JointGenerator.lean	168
+073	4.4	clause	1097	clause support	IsingStability.Stopped.killed_trace_loss	lean/Lemma44.lean	153
+073	4.4	clause	1097	clause support	IsingStability.Stopped.exit_flux	lean/Lemma44.lean	97
+074	4.4	clause	1099-1100	clause support	IsingStability.Stopped.exit_pos	lean/JointGenerator.lean	157
+075	4.4	clause	1102-1125	clause support	IsingStability.Stopped.pairGain_midpoints	lean/Lemma44.lean	44
+075	4.4	clause	1102-1125	clause support	IsingStability.Stopped.Midpoint.joint_average	lean/MarkKernel.lean	190
+075	4.4	clause	1102-1125	clause support	IsingStability.Stopped.UniformMark.bin_test	lean/UniformMarkRaw.lean	52
+075	4.4	clause	1102-1125	clause support	IsingStability.Stopped.UniformMark.bin_law	lean/UniformMarkRaw.lean	62
+076	4.6	clause	1189-1191	clause support	IsingStability.Stopped.finite_approximation_and_mass_balance	lean/Lemma46.lean	51
+076	4.6	clause	1189-1191	clause support	IsingStability.Stopped.torus_finite_approximation_and_mass_balance	lean/Lemma46.lean	82
+076	4.6	clause	1189-1191	clause support	IsingStability.Stopped.ballThresholds_mem	lean/ComparisonLaw.lean	38
+076	4.6	clause	1189-1191	clause support	IsingStability.Stopped.eventual_word_law	lean/WordLaw.lean	93
+076	4.6	clause	1189-1191	clause support	IsingStability.Stopped.tossMass_nonneg	lean/WordLaw.lean	71
+076	4.6	clause	1189-1191	clause support	IsingStability.Stopped.tossMass_total	lean/WordLaw.lean	87
+076	4.6	clause	1189-1191	clause support	IsingStability.Stopped.wordMass_nonneg	lean/WordLaw.lean	19
+076	4.6	clause	1189-1191	clause support	IsingStability.Stopped.wordMass_total	lean/WordLaw.lean	25
+077	4.6	clause	1192	clause support	IsingStability.Stopped.gammaWord_snoc	lean/CoupledWords.lean	30
+077	4.6	clause	1192	clause support	IsingStability.Stopped.meanGamma_eq	lean/CoupledWords.lean	54
+077	4.6	clause	1192	clause support	IsingStability.Stopped.meanGamma_limit	lean/CoupledWords.lean	73
+078	4.6	clause	1193-1195	clause support	IsingStability.Stopped.torus_disagreement_limit	lean/ComparisonLaw.lean	65
+078	4.6	clause	1193-1195	clause support	IsingStability.Stopped.uTorus_eq	lean/ComparisonLaw.lean	52
+078	4.6	clause	1193-1195	clause support	IsingStability.Stopped.disagreement_limit	lean/ClassicalWords.lean	130
+079	4.6	clause	1196-1197	clause support	IsingStability.Stopped.gammaWord_valid	lean/CoupledWords.lean	39
+079	4.6	clause	1196-1197	clause support	IsingStability.Stopped.survivorFlow_pos	lean/StoppedPositive.lean	48
+079	4.6	clause	1196-1197	clause support	IsingStability.Stopped.killedFlow_trace_le	lean/SurvivalTrace.lean	55
+080	4.6	clause	1198-1202	clause support	IsingStability.Stopped.exit_mass_deriv	lean/ExitMass.lean	37
+080	4.6	clause	1198-1202	clause support	IsingStability.Stopped.exit_mass_hasIntegral	lean/ExitMass.lean	55
+080	4.6	clause	1198-1202	clause support	IsingStability.Stopped.exit_mass_balance	lean/ExitMass.lean	68
+081	6.6	clause	1814-1817	clause support	IsingStability.Stopped.Weighted.referenceGen_at_one	lean/PureTransverse.lean	823
+081	6.6	clause	1814-1817	clause support	IsingStability.Stopped.globalParity_prod_univ	lean/PureTransverse.lean	246
+081	6.6	clause	1814-1817	clause support	IsingStability.Stopped.globalParity_symmetry	lean/PureTransverse.lean	41
+081	6.6	clause	1814-1817	clause support	IsingStability.Stopped.torusLoss_reversal	lean/PureTransverse.lean	65
+081	6.6	clause	1814-1817	clause support	IsingStability.Stopped.globalParity_commutes_jump	lean/PureTransverse.lean	71
+081	6.6	clause	1814-1817	clause support	IsingStability.Stopped.singleBath_conserved	lean/PureTransverse.lean	133
+081	6.6	clause	1814-1817	clause support	IsingStability.Stopped.Weighted.endpoint_conserved	lean/PureTransverse.lean	844
+082	6.6	clause	1817-1818	clause support	IsingStability.Stopped.singleBath_expectation	lean/PureTransverse.lean	144
+082	6.6	clause	1817-1818	clause support	IsingStability.Stopped.singleBath_opposite	lean/PureTransverse.lean	349
+082	6.6	clause	1817-1818	clause support	IsingStability.Stopped.Paper.opposite	lean/Bridge33.lean	84
+083	6.6	clause	1819	clause support	IsingStability.Stopped.Paper.cesaro	lean/Bridge33.lean	58
+083	6.6	clause	1819	clause support	IsingStability.Stopped.Paper.opposite	lean/Bridge33.lean	84
+083	6.6	clause	1819	clause support	IsingStability.Stopped.orbitMean_state	lean/Stationary.lean	52
+083	6.6	clause	1819	clause support	IsingStability.Stopped.orbitMean_bound	lean/Stationary.lean	68
+083	6.6	clause	1819	clause support	IsingStability.Stopped.state_compact	lean/Stationary.lean	35
+083	6.6	clause	1819	clause support	IsingStability.Stopped.stationary_iff_generator	lean/Stationary.lean	42
+084	6.6	clause	1820-1822	clause support	IsingStability.Stopped.Weighted.endpoint_two_states	lean/PureTransverse.lean	852
+084	6.6	clause	1820-1822	clause support	IsingStability.Stopped.Weighted.endpoint_not_unique	lean/PureTransverse.lean	861
+084	6.6	clause	1820-1822	clause support	IsingStability.Stopped.Susc.Free.SL.critical_pos	lean/Cut27Necessity.lean	25
+085	7.2	clause	2133-2136	clause support	IsingStability.Stopped.proposition_72	lean/RegionResults.lean	41
+085	7.2	clause	2133-2136	clause support	IsingStability.Stopped.frozenField_active	lean/FrozenBoundary.lean	46
+085	7.2	clause	2133-2136	clause support	IsingStability.Stopped.frozenField_of_boundary	lean/FrozenBoundary.lean	56
+085	7.2	clause	2133-2136	clause support	IsingStability.Stopped.frozenKernel_of_field	lean/FrozenBoundary.lean	89
+085	7.2	clause	2133-2136	clause support	IsingStability.Stopped.frozenGibbs_of_field	lean/FrozenBoundary.lean	107
+085	7.2	clause	2133-2136	clause support	IsingStability.Stopped.regionXi_expand	lean/RegionFormula.lean	12
+085	7.2	clause	2133-2136	clause support	IsingStability.Stopped.regionXi_field_formula	lean/RegionFormula.lean	39
+085	7.2	clause	2133-2136	clause support	IsingStability.Stopped.pairedGibbs_sum	lean/CoherentGibbs.lean	14
+085	7.2	clause	2133-2136	clause support	IsingStability.Stopped.regionJoin_self	lean/RegionMask.lean	28
+086	7.2	clause	2137-2141	clause support	IsingStability.Stopped.proposition_72	lean/RegionResults.lean	41
+086	7.2	clause	2137-2141	clause support	IsingStability.Stopped.frozenWorst_boundary	lean/FrozenBoundary.lean	134
+086	7.2	clause	2137-2141	clause support	IsingStability.Stopped.empty_regionXi	lean/RegionEmpty.lean	43
+086	7.2	clause	2137-2141	clause support	IsingStability.Stopped.empty_frozenWorst	lean/RegionEmpty.lean	20
+086	7.2	clause	2137-2141	clause support	IsingStability.Stopped.empty_regionSubsystem	lean/RegionEmpty.lean	31
+087	7.2	clause	2142-2146	clause support	IsingStability.Stopped.coherentBoundary_sum	lean/CoherentBoundary.lean	53
+087	7.2	clause	2142-2146	clause support	IsingStability.Stopped.coherentBoundary_norm	lean/CoherentBoundary.lean	73
+087	7.2	clause	2142-2146	clause support	IsingStability.Stopped.coherentBoundary_exact	lean/CoherentBoundary.lean	106
+087	7.2	clause	2142-2146	clause support	IsingStability.Stopped.coherentBoundary_components	lean/CoherentBoundary.lean	86
+087	7.2	clause	2142-2146	clause support	IsingStability.Stopped.coherentBoundary_stationary_iff	lean/CoherentCriterion.lean	77
+088	7.2	clause	2146-2150	clause support	IsingStability.Stopped.fieldBall_collision_iff	lean/FieldBall.lean	75
+088	7.2	clause	2146-2150	clause support	IsingStability.Stopped.coherentBoundary_ball_iff	lean/CoherentBall.lean	12
+089	8.1	clause	2343-2348	clause support	IsingStability.Stopped.single_neighbour_influence	lean/Lemma81.lean	47
+089	8.1	clause	2343-2348	clause support	IsingStability.Stopped.torus_influence_sharp	lean/InfluenceSharp.lean	44
+089	8.1	clause	2343-2348	clause support	IsingStability.Stopped.influenceMax_attained	lean/InfluenceMax.lean	59
+090	8.1	clause	2349	clause support	IsingStability.Stopped.influenceMax_le	lean/InfluenceMax.lean	70
+090	8.1	clause	2349	clause support	IsingStability.Stopped.influenceMax_zero	lean/InfluenceMax.lean	87
+091	8.1	clause	2350-2355	clause support	IsingStability.Stopped.frozen_influence_decay	lean/Lemma81.lean	23
+091	8.1	clause	2350-2355	clause support	IsingStability.Stopped.region_influence_decay	lean/Lemma81.lean	32
+091	8.1	clause	2350-2355	clause support	IsingStability.Stopped.torus_influence_decay	lean/Lemma81.lean	37
+091	8.1	clause	2350-2355	clause support	IsingStability.Stopped.heat_test_oscillation	lean/SpinOscillation.lean	36
+091	8.1	clause	2350-2355	clause support	IsingStability.Stopped.netSpin_decay	lean/TotalSpin.lean	58
+092	8.1	clause	2356-2358	clause support	IsingStability.Stopped.influence_line_lt_one	lean/InfluenceTorus.lean	87
+092	8.1	clause	2356-2358	clause support	IsingStability.Stopped.chain_attains_influence	lean/Lemma81.lean	87
+092	8.1	clause	2356-2358	clause support	IsingStability.Stopped.influence_plane_lt_one	lean/InfluenceTorus.lean	92
+093	Appendix A	clause	2612-2617	clause support	IsingStability.Stopped.Cover.appendix	lean/Block32Main.lean	1038
+093	Appendix A	clause	2612-2617	clause support	IsingStability.Stopped.Cover.mrsct	lean/Block32Main.lean	1033
+093	Appendix A	clause	2612-2617	clause support	IsingStability.Stopped.Cover.finite_zero	lean/Block32Main.lean	1140
+093	Appendix A	clause	2612-2617	clause support	IsingStability.Stopped.appendix_A2	lean/AppendixA.lean	41
+094	Appendix A	clause	2619-2628	clause support	IsingStability.Stopped.zeroBath_rate	lean/ZeroBathEntry.lean	11
+094	Appendix A	clause	2619-2628	clause support	IsingStability.Stopped.zeroBath_unit	lean/ZeroBathEntry.lean	36
+094	Appendix A	clause	2619-2628	clause support	IsingStability.Stopped.zeroBath_gen	lean/ZeroBathEntry.lean	14
+094	Appendix A	clause	2619-2628	clause support	IsingStability.Stopped.zeroBath_self_dual	lean/ZeroBathEntry.lean	22
+094	Appendix A	clause	2619-2628	clause support	IsingStability.Stopped.zeroBathLabel_iff	lean/ZeroBathLabel.lean	14
+094	Appendix A	clause	2619-2628	clause support	IsingStability.Stopped.zeroBathPinch_X	lean/ZeroBathPinch.lean	37
+095	Appendix A	clause	2629-2632	clause support	IsingStability.Stopped.zeroBath_flip_label	lean/ZeroBathLabel.lean	35
+095	Appendix A	clause	2629-2632	clause support	IsingStability.Stopped.zeroBath_observable_comm	lean/ZeroBathComm.lean	34
+095	Appendix A	clause	2629-2632	clause support	IsingStability.Stopped.zeroBath_comm	lean/ZeroBathComm.lean	27
+096	Appendix A	clause	2633-2637	clause support	IsingStability.Stopped.zeroBath_flow_dual	lean/ZeroBathEntry.lean	32
+096	Appendix A	clause	2633-2637	clause support	IsingStability.Stopped.zeroBath_flow	lean/ZeroBathFlow.lean	29
+096	Appendix A	clause	2633-2637	clause support	IsingStability.Stopped.zeroBath_eigen	lean/ZeroBathFlow.lean	17
+096	Appendix A	clause	2633-2637	clause support	IsingStability.Stopped.zeroBathLimit_apply	lean/ZeroBathProjection.lean	19
+096	Appendix A	clause	2633-2637	clause support	IsingStability.Stopped.zeroBathOdd_apply	lean/ZeroBathProjection.lean	22
+096	Appendix A	clause	2633-2637	clause support	IsingStability.Stopped.zeroBath_trivial	lean/ZeroBathProjection.lean	47
+096	Appendix A	clause	2633-2637	clause support	IsingStability.Stopped.zeroBath_bulk_sectors	lean/ZeroBathProjection.lean	58
+096	Appendix A	clause	2633-2637	clause support	IsingStability.Stopped.zeroBath_tendsto	lean/ZeroBathLimit.lean	14
+097	Appendix A	clause	2637-2639	clause support	IsingStability.Stopped.zeroBath_paper	lean/ZeroBath.lean	24
+097	Appendix A	clause	2637-2639	clause support	IsingStability.Stopped.zeroBath_paper_budget	lean/ZeroBath.lean	15
+097	Appendix A	clause	2637-2639	clause support	IsingStability.Stopped.zeroBath_at_five	lean/ZeroBath.lean	39
+097	Appendix A	clause	2637-2639	clause support	IsingStability.Stopped.zeroBath_diamond_torus	lean/ZeroBathCapacity.lean	23
+098	Appendix A	clause	2640-2641	clause support	IsingStability.Stopped.closedNbr_card	lean/PropagationMatrix.lean	59
+098	Appendix A	clause	2640-2641	clause support	IsingStability.Stopped.cover_incidence	lean/CoverLoad.lean	44
+098	Appendix A	clause	2640-2641	clause support	IsingStability.Stopped.cover_instance	lean/CoverInstance.lean	42
+099	Appendix A	clause	2643-2647	clause support	IsingStability.Stopped.appendix_A1	lean/AppendixDifference.lean	55
+099	Appendix A	clause	2643-2647	clause support	IsingStability.Stopped.bathDifference_max	lean/AppendixDifference.lean	29
+099	Appendix A	clause	2643-2647	clause support	IsingStability.Stopped.bathDifference_point	lean/AppendixDifference.lean	22
+100	Appendix A	clause	2648-2654	clause support	IsingStability.Stopped.signedSite_op	lean/SignedSite.lean	36
+100	Appendix A	clause	2648-2654	clause support	IsingStability.Stopped.signedSite_trace	lean/SignedSite.lean	59
+100	Appendix A	clause	2648-2654	clause support	IsingStability.Stopped.signedSite_complete	lean/SignedSite.lean	69
+101	Appendix A	clause	2655-2657	clause support	IsingStability.Stopped.bathOffset_aligned	lean/BathAmplitude.lean	60
+101	Appendix A	clause	2655-2657	clause support	IsingStability.Stopped.bathAligned_field	lean/BathAmplitude.lean	50
+101	Appendix A	clause	2655-2657	clause support	IsingStability.Stopped.bathDifference_attained	lean/AppendixDifference.lean	44
+102	Appendix A	clause	2659-2674	clause support	IsingStability.Stopped.cover_total_change	lean/CoverLoad.lean	70
+102	Appendix A	clause	2659-2674	clause support	IsingStability.Stopped.cover_instance	lean/CoverInstance.lean	42
+102	Appendix A	clause	2659-2674	clause support	IsingStability.Stopped.Cover.appendix	lean/Block32Main.lean	1038
+102	Appendix A	clause	2659-2674	clause support	IsingStability.Stopped.Cover.mrsct	lean/Block32Main.lean	1033
+103	Appendix A	clause	2675-2680	clause support	IsingStability.Stopped.coverCriterion_line	lean/CoverScaleLine.lean	28
+103	Appendix A	clause	2675-2680	clause support	IsingStability.Stopped.coverLine_excluded	lean/CoverScaleLine.lean	44
+103	Appendix A	clause	2675-2680	clause support	IsingStability.Stopped.Paper.main	lean/Bridge33.lean	26
+103	Appendix A	clause	2675-2680	clause support	IsingStability.Stopped.Susc.Free.SL.critical_chain	lean/Cut27Necessity.lean	28
+103	Appendix A	clause	2675-2680	clause support	IsingStability.Stopped.Cover.Last.line_mix	lean/Last33.lean	263
+104	1.2	statement	254-275	statement entry	IsingStability.Stopped.Family48.allFamilies55	lean/Uniform55.lean	26
+104	1.2	statement	254-275	statement entry	IsingStability.Stopped.Family48.characterization55	lean/Uniform55.lean	14
+105	1.2	proof	1833-2037	proof steps	IsingStability.Stopped.Family48.stable_of_region54	lean/Stability54.lean	300
+105	1.2	proof	1833-2037	proof steps	IsingStability.Stopped.Family48.stable_relax	lean/Uniform48.lean	189
+105	1.2	proof	1833-2037	proof steps	IsingStability.Stopped.Family48.stable_rapid	lean/Uniform48.lean	133
+105	1.2	proof	1833-2037	proof steps	IsingStability.Stopped.Family48.necessary_family	lean/Necessity50.lean	28
+106	1.2	shared clocks	263-265	shared clocks	IsingStability.Stopped.Family48.atTime_eq_limit	lean/Uniform48.lean	391
+106	1.2	shared clocks	263-265	shared clocks	IsingStability.Stopped.Family48.physical_iff	lean/Uniform48.lean	397
+107	1.2	line	282-286	one dimension	IsingStability.Stopped.Family48.line_iff55	lean/Uniform55.lean	51
+107	1.2	line	282-286	one dimension	IsingStability.Stopped.Family48.line_interval55	lean/Uniform55.lean	57
+108	(1.6)	full ray	288-297	full ray	IsingStability.Stopped.Family48.ray_iff55	lean/Uniform55.lean	31
+109	(1.6)	weak nonzero field	298-302	weak nonzero field	IsingStability.Stopped.Family48.weak_ray55	lean/Uniform55.lean	37
+110	§6.4	signed fields	1834-1838	signed fields	IsingStability.Stopped.Family48.familyTest52_abs	lean/Criterion52.lean	280
+110	§6.4	signed fields	1834-1838	signed fields	IsingStability.Stopped.Family48.tableTest53_actual	lean/Finite53.lean	120
+111	§6.4	compactness and continuity	1846-1868	compactness and continuity	IsingStability.Stopped.Family48.tableClosure53_compact	lean/Finite53.lean	51
+111	§6.4	compactness and continuity	1846-1868	compactness and continuity	IsingStability.Stopped.Family48.tableTest53_continuous	lean/Finite53.lean	104
+111	§6.4	compactness and continuity	1846-1868	compactness and continuity	IsingStability.Stopped.Family48.tableTest53_open	lean/Finite53.lean	109
+112	(6.7)	damping	1869-1898	damping	IsingStability.Stopped.Family48.sector_odd	lean/Dephasing51.lean	108
+112	(6.7)	damping	1869-1898	damping	IsingStability.Stopped.Family48.dephasing_at_bound	lean/Dephasing51.lean	276
+112	(6.7)	damping	1869-1898	damping	IsingStability.Stopped.Family48.uniform_dephasing	lean/Dephasing51.lean	289
+113	(6.8)	test	1900-1920	test	IsingStability.Stopped.Family48.criterion52	lean/Criterion52.lean	761
+114	§6.4	finite limits	1922-1940	finite limits	IsingStability.Stopped.Family48.finite_family53	lean/Finite53.lean	307
+114	§6.4	finite limits	1922-1940	finite limits	IsingStability.Stopped.Family48.positive_gap53	lean/Finite53.lean	278
+114	§6.4	finite limits	1922-1940	finite limits	IsingStability.Stopped.Family48.strict_zero53	lean/Finite53.lean	226
+115	§6.4	limits at infinity, alternative proof	1942-1962	limits at infinity, alternative proof	IsingStability.Stopped.Family48.saturated54	lean/Stability54.lean	15
+115	§6.4	limits at infinity, alternative proof	1942-1962	limits at infinity, alternative proof	IsingStability.Stopped.Family48.pair_drift54	lean/Stability54.lean	76
+115	§6.4	limits at infinity, alternative proof	1942-1962	limits at infinity, alternative proof	IsingStability.Stopped.Family48.saturated_gap54	lean/Stability54.lean	160
+115	§6.4	limits at infinity, alternative proof	1942-1962	limits at infinity, alternative proof	IsingStability.Stopped.Family48.saturated_strict54	lean/Stability54.lean	179
+116	§6.4	finite subcover	1964-1969	finite subcover	IsingStability.Stopped.Family48.finite_subcover54	lean/Stability54.lean	213
+116	§6.4	finite subcover	1964-1969	finite subcover	IsingStability.Stopped.Family48.finite_threshold54	lean/Stability54.lean	236
+116	§6.4	finite subcover	1964-1969	finite subcover	IsingStability.Stopped.Family48.stable_of_cover54	lean/Stability54.lean	259
+117	(6.9)	small tori	1971-1988	small tori	IsingStability.Stopped.Family48.small_distance52	lean/Criterion52.lean	707
+117	(6.9)	small tori	1971-1988	small tori	IsingStability.Stopped.Family48.small_family52	lean/Criterion52.lean	717
+118	§6.4	D implies B and C	1990-1995	D implies B and C	IsingStability.Stopped.Family48.stable_relax	lean/Uniform48.lean	189
+118	§6.4	D implies B and C	1990-1995	D implies B and C	IsingStability.Stopped.Family48.stable_rapid	lean/Uniform48.lean	133
+119	§6.4	B or C implies A	1997-2036	B or C implies A	IsingStability.Stopped.Family48.avoids_of_zero	lean/Uniform48.lean	676
+119	§6.4	B or C implies A	1997-2036	B or C implies A	IsingStability.Stopped.Family48.zero_necessary_actual	lean/Necessity50.lean	20
+119	§6.4	B or C implies A	1997-2036	B or C implies A	IsingStability.Stopped.Family48.bounded_of_relax_or_rapid	lean/Polar49.lean	160
+119	§6.4	B or C implies A	1997-2036	B or C implies A	IsingStability.Stopped.Family48.necessary_family	lean/Necessity50.lean	28
+120	(6.10)	escape estimate	2019-2036	escape estimate	IsingStability.Stopped.Family48.escape_three	lean/Polar49.lean	165

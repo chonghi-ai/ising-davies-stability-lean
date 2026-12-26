@@ -1,0 +1,3 @@
+sha256 Examples50.lean 2a6e9a2d99816ad5d4d81f768062d3f3596c7c73d36d7c0fbb94ed9e0a98e207
+$ lean -DwarningAsError=true Examples50.lean
+PASS 12 client statements, no diagnostics

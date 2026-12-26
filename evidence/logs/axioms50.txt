@@ -1,0 +1,4 @@
+'IsingStability.Stopped.Family48.exclude_critical_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingStability.Stopped.Family48.line_region_iff_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingStability.Stopped.Family48.necessary_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsingStability.Stopped.Family48.zero_necessary_actual' depends on axioms: [propext, Classical.choice, Quot.sound]

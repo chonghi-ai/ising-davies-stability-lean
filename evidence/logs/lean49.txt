@@ -1,0 +1,11 @@
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+prerequisite_modules=914 LEAN_NUM_THREADS=1
+allowlist=Classical.choice, Quot.sound, propext
+sha256 IsingStability_B48.zip 7c7d5c1139cdc48c2f68478f922ac9d3d5a391bf5b12f52766d5fe1dfb4d145a
+$ lean -DwarningAsError=true -o Polar49.olean Polar49.lean
+$ leanchecker --verbose Polar49
+replaying Polar49
+sha256 Polar49.lean 7cb6144afcd989a91bd33dbad253a9c059185348b2593b6be391965edd370e27
+$ lean -DwarningAsError=true Audit49.lean
+Polar49 declarations=10 generated=1 source_theorems=9 all_theorems=10
+PASS modules=1 declarations=10 source=9 generated=1 source_theorems=9 printed_theorems=10 private_source_theorems=0

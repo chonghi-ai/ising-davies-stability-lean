@@ -1,0 +1,11 @@
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+prerequisite_modules=1254 LEAN_NUM_THREADS=1
+allowlist=Classical.choice, Quot.sound, propext
+sha256 IsingStability_B53.zip 23f985bba9299645450f78b9c4f93e8c45b407df0a90b733052beb3a5d47d988
+$ lean -DwarningAsError=true -o Stability54.olean Stability54.lean
+$ leanchecker --verbose Stability54
+replaying Stability54
+sha256 Stability54.lean 3bafce347bca2cf2c602ed810f92832ce58b34c590ebe9517187a566b422cea9
+$ lean -DwarningAsError=true Audit54.lean
+Stability54 declarations=23 generated=10 source_theorems=12 all_theorems=22
+PASS modules=1 declarations=23 source=13 generated=10 source_theorems=12 printed_theorems=22 private_source_theorems=0
