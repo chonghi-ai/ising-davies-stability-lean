@@ -1,5 +1,9 @@
 # Lean 4 proofs for Ising Davies stability
 
+**Author** — Tsung-Hsi Tsai
+
+**RC2** · [MIT License](LICENSE) · [Third-party notices](NOTICE.md) · Copyright (c) 2026 Academia Sinica
+
 This project accompanies *Uniform stability of rapid mixing for the dissipative part of a ferromagnetic Ising Davies generator*. The [theorem guide](CONCORDANCE.md) covers the 34 numbered statements and the appendix. For all 260 links between the manuscript and the formal development, see the [detailed index](CONCORDANCE.tsv).
 
 | Result | Starting point | What to inspect |
@@ -69,4 +73,4 @@ Next, the runner checks the 41 client files, scans all project constants for une
 - [Theorem index](evidence/theorems.tsv) lists 5,605 explicit theorems and lemmas with source locations. [Declaration inventory](evidence/inventory.json) lists 11,538 constants including generated declarations. The audit permits only `propext`, `Classical.choice` and `Quot.sound`. See [the audit program](tools/audit.py).
 - [Project references](evidence/references.json) records each declaration name followed by three arrays of zero-based row indices for type, body and structural references. This graph combines the Batch 34 graph with the eight increments. The historical log files retain their original scope. No private archive is needed for either command.
 - [SHA256SUMS](SHA256SUMS) detects changes relative to this copy. It is unsigned. The version 7 TeX file used for the concordance has SHA-256 `89f87d8b81af8e705b0df41c4ee5f7fc3141b220ab7fc59fab9af304bb7220f2`. Paper revisions and software releases are numbered independently.
-- AI tools contributed to the mathematical development, manuscript, Lean proofs and review. The paper describes the division of work. See [distribution notes](NOTICE.md) for the scope of this package.
+- Under the author’s direction, ChatGPT and Claude carried out the mathematical derivations, wrote the manuscript and formalized the proofs in Lean. The paper describes AI involvement and the limits of human review. See [distribution notes](NOTICE.md) for the scope of this package.
